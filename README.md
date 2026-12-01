@@ -1,4 +1,4 @@
-# Практична робота №?
+# Практична робота №3
 
 ## Інформація про автора
 
@@ -8,4 +8,6 @@
 **Семестр:** 5
 
 ## Результати виконання роботи
-![](screenshots/pr?-screenshot?.png)
+
+### Calculator Demonstation:
+![Calculator Demonstation](screenshots/p3-screenshot1.png)
