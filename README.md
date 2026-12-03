@@ -8,4 +8,6 @@
 **Семестр:** 5
 
 ## Результати виконання роботи
-![](screenshots/pr?-screenshot?.png)
+
+### ?:
+![?](screenshots/p?-screenshot?.png)
