@@ -1,0 +1,9 @@
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\module-info.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\enums\Size.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\exceptions\InvalidOrderDataException.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\interfaces\OrderRepository.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\internal\InMemoryOrderRepository.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\models\Clothing.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\models\Electronics.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\models\Order.java
+D:\Projects\Java\OrderManagementSystem\modules\order.storage\src\main\java\store\storage\models\Product.java
